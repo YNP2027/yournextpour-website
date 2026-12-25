@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Get Your Next Pour</title>
+<meta name="description" content="Wine, cocktail and mocktail picks for any menu, meal or bottle. 8 free picks a day, no account needed.">
+<meta property="og:title" content="A friend shared a pick from Your Next Pour">
+<meta property="og:description" content="Snap the menu. Get your next pour. Free on iPhone, coming soon to Android.">
+<meta property="og:image" content="https://yournextpour.ca/assets/icon.png">
+<meta property="og:url" content="https://yournextpour.ca/get">
+<meta name="apple-itunes-app" content="app-id=6815078969">
+<meta name="theme-color" content="#120D07">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#120D07;color:#F3E9D6;font-family:'Source Sans 3',system-ui,-apple-system,sans-serif;line-height:1.5}
+a{color:#D9B66A}a:hover{color:#F0D79A}
+a:focus-visible,.btn:focus-visible{outline:3px solid #F0D79A;outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+header{padding-top:max(22px,env(safe-area-inset-top));padding-bottom:8px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#F3E9D6}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand span{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:21px}
+main{flex:1}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;padding-top:20px;padding-bottom:40px}
+.card{padding:20px;border-radius:18px;background:#1C150D;border:1px solid #3A2F20;display:flex;flex-direction:column;gap:6px}
+.card .k{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;color:#D9B66A}
+.card .w{margin:4px 0 0;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;line-height:1.2;overflow-wrap:anywhere}
+.card .o,.card .d{margin:0;font-size:15px;color:#D6C8AE;overflow-wrap:anywhere}
+.card .n{margin:2px 0 0;font-size:15px;line-height:1.5;color:#B9AA8F;overflow-wrap:anywhere}
+.card .more{margin:10px 0 0;padding-top:12px;border-top:1px solid #2E251A;font-size:14px;color:#B9AA8F}
+h1{margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:clamp(30px,7.5vw,54px);line-height:1.1;color:#F7EEDC}
+.lead{margin:14px 0 0;font-size:clamp(16px,2.2vw,19px);line-height:1.55;color:#CDBFA6;max-width:34em}
+.ctas{margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 22px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none;text-align:center}
+.btn-gold{background:#D9B66A;color:#1D1608!important}
+.btn-gold:hover{background:#E6C67E}
+.btn-line{border:2px solid #D9B66A;color:#D9B66A!important}
+.soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:60px;padding:10px 20px;border-radius:14px;border:1px dashed #6A5A40;color:#D6C8AE;text-align:center}
+.soon b{font-size:16px}
+.soon small{font-size:14px;color:#ADA08A}
+.feats{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.feats li{display:flex;align-items:center;gap:12px;font-size:15px;color:#D6C8AE}
+.feats li:before{content:"";width:8px;height:8px;border-radius:50%;background:#D9B66A;flex:none}
+.qr{display:none;margin-top:26px;align-items:center;gap:16px}
+.qr svg{width:112px;height:112px;flex:none;border-radius:10px;background:#F3E9D6;padding:6px}
+.qr p{margin:0;font-size:15px;color:#CDBFA6}
+footer{border-top:1px solid #2A2117;padding-top:18px;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:13px;color:#A8987C}
+footer a{color:#CDBFA6}
+.soon-line{text-align:center;font-size:14px;color:#ADA08A;padding:6px 0}
+.soon-line small{display:none}
+.btn-line svg{display:none}
+[hidden]{display:none!important}
+@media (min-width:600px){
+  .ctas{flex-direction:row;flex-wrap:wrap}
+  .ctas>*{flex:1 1 240px}
+  .feats{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  .grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:48px;padding-bottom:72px}
+  .grid .share{order:2}
+  .card{padding:28px}
+  .card .w{font-size:30px}
+  body.desktop .qr{display:flex}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="../assets/icon.png" alt="" width="40" height="40"><span>Your Next Pour</span></a></div></header>
+<main>
+<div class="wrap grid">
+<section class="share" id="share" hidden aria-label="Shared pick">
+<div class="card">
+<p class="k">A FRIEND SHARED A PICK WITH YOU</p>
+<p class="w" id="w"></p>
+<p class="o" id="o" hidden></p>
+<p class="d" id="d" hidden></p>
+<p class="n" id="n" hidden></p>
+<p class="more">Get the app to save it to My wines and find where to buy it nearby.</p>
+</div>
+</section>
+<section>
+<h1>Snap the menu. Get your next pour.</h1>
+<p class="lead">Wine, cocktail and mocktail picks for any menu, meal or bottle. 8 free picks a day, no account needed.</p>
+<div class="ctas" id="ctas">
+<a class="btn btn-gold" id="appstore" href="https://apps.apple.com/app/id6815078969"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg><span id="appstore-label">Download on the App Store</span></a>
+<div class="soon" id="play" aria-disabled="true"><b>Coming soon to Google Play</b><small>The Android app is on its way</small></div>
+</div>
+<div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code for yournextpour.ca/get"><path fill="#f3e9d6" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#120d07" d="M2 2.5h7m3 0h1m7 0h1m3 0h7m-29 1h1m5 0h1m1 0h4m3 0h4m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h4m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h3m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h6m4 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h2m2 0h2m1 0h1m1 0h1m-19 1h3m1 0h2m4 0h1m1 0h2m1 0h1m3 0h1m5 0h2m-28 1h1m4 0h1m2 0h2m1 0h1m3 0h2m1 0h9m1 0h1m-28 1h3m1 0h4m1 0h2m10 0h1m1 0h2m1 0h1m-28 1h2m1 0h1m3 0h4m1 0h2m5 0h2m7 0h1m-25 1h4m1 0h3m2 0h1m2 0h1m3 0h1m1 0h1m1 0h4m-28 1h1m1 0h2m2 0h2m1 0h3m1 0h1m1 0h1m2 0h1m2 0h2m1 0h2m1 0h1m-28 1h2m2 0h2m1 0h5m4 0h4m1 0h4m1 0h2m-29 1h3m1 0h1m2 0h3m1 0h5m1 0h2m5 0h2m1 0h1m-26 1h1m1 0h5m1 0h3m1 0h1m1 0h5m2 0h3m-25 1h1m1 0h1m4 0h5m1 0h1m1 0h2m2 0h1m2 0h1m-24 1h1m2 0h1m1 0h3m2 0h1m2 0h1m1 0h3m2 0h1m1 0h1m2 0h1m-19 1h1m2 0h1m1 0h2m3 0h1m1 0h1m1 0h2m1 0h5m-28 1h2m1 0h3m1 0h2m2 0h1m1 0h1m2 0h8m1 0h1m-19 1h1m2 0h3m2 0h1m1 0h3m3 0h2m2 0h1m-29 1h7m3 0h2m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m1 0h2m-28 1h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m3 0h2m1 0h2m3 0h1m1 0h7m-27 1h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h4m4 0h1m1 0h2m-28 1h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m-29 1h1m5 0h1m1 0h1m3 0h1m3 0h1m3 0h1m1 0h1m1 0h1m2 0h1m-28 1h7m3 0h1m1 0h1m2 0h2m1 0h6m3 0h1"/></svg><p>Scan with your phone's camera.<br>It opens the right store for your phone.</p></div>
+<ul class="feats">
+<li>Scan a restaurant drinks menu</li>
+<li>Pair wine with any dish</li>
+<li>Scan a bottle for notes and nutrition</li>
+<li>Find where to buy it nearby</li>
+</ul>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>For adults of legal drinking age. Please enjoy responsibly.</span><span><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · © 2026 Your Next Pour</span></div></footer>
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var ctas = document.getElementById("ctas");
+  var store = document.getElementById("appstore");
+  var play = document.getElementById("play");
+  if (isAndroid) {
+    // Google Play first; the App Store link stays for anyone on an iPhone.
+    ctas.insertBefore(play, store);
+    store.className = "btn btn-line";
+    document.getElementById("appstore-label").textContent = "On an iPhone? Get it on the App Store";
+  } else if (isIOS) {
+    // iPhone: one clear button; Android is a quiet note.
+    play.className = "soon-line";
+    play.querySelector("b").textContent = "Android: coming soon to Google Play";
+    play.querySelector("b").style.fontWeight = "400";
+  } else {
+    document.body.classList.add("desktop");
+  }
+  // Optional shared pick from the link: ?w=wine&o=origin&d=dish&n=note. Shown as plain text only.
+  var p = new URLSearchParams(location.search);
+  function val(k) { var v = (p.get(k) || "").replace(/\s+/g, " ").trim(); return v.length > 140 ? v.slice(0, 139) + "…" : v; }
+  var w = val("w");
+  if (w) {
+    document.getElementById("w").textContent = w;
+    [["o", ""], ["d", "Paired with "], ["n", ""]].forEach(function (f) {
+      var v = val(f[0]);
+      if (v) { var el = document.getElementById(f[0]); el.textContent = f[1] + v; el.hidden = false; }
+    });
+    document.getElementById("share").hidden = false;
+    document.title = w + " · shared from Your Next Pour";
+  }
+})();
+</script>
+</body>
+</html>
